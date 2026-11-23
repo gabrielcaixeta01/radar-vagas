@@ -1,57 +1,34 @@
-# 📡 Radar — 16 de novembro de 2026
+# 📡 Radar — 23 de novembro de 2026
 
-## 🎯 Estágios, trainee e júnior (16)
+## 🎯 Estágios, trainee e júnior (7)
 
-- **[Product Ops Engineer](https://br.indeed.com/viewjob?jk=64d3d9e1533c778a)**  
-  `Conta Azul` · Remoto, Brazil · remoto · nota 8  
-  _bate com o CV: python, sql, data science, automacao, dados, data_
-- **[Pessoa Analista de Dados Júnior](https://br.indeed.com/viewjob?jk=9c1bb09cb97c5dd7)**  
-  `Datum Software` · Remoto, Brazil · remoto · nota 8  
-  _bate com o CV: python, sql, power bi, automacao, dados, analytics_
-- **[Desenvolvedor(a) .NET Junior](https://br.indeed.com/viewjob?jk=61cc346ee4385d6d)**  
-  `Inex` · São Paulo, SP, Brazil · remoto · nota 8  
-  _bate com o CV: sql, javascript, power apps, automacao, dados, data_
-- **[ANALISTA DE WEB ANALYTICS JR](https://br.indeed.com/viewjob?jk=d5dc8d14d3f122d2)**  
-  `Magazine Luiza` · Remoto, Brazil · remoto · nota 8  
-  _bate com o CV: python, sql, power bi, automacao, dados, data_
-- **[Desenvolvedor Back-end Jr.](https://br.indeed.com/viewjob?jk=9488b71af54327a0)**  
-  `Smart NX` · Remoto, Brazil · remoto · nota 8  
-  _bate com o CV: sql, typescript, javascript, testes, dados, backend_
-- **[Estagiário em Dados e Auditoria Interna](https://br.indeed.com/viewjob?jk=cb365daad3f03991)**  
-  `Amarante Hospitalidade` · Recife, PE, Brazil · remoto · nota 7  
-  _bate com o CV: sql, power bi, testes, dados, analytics_
-- **[Desenvolvedor Node Junior/MidLevel - Trabalho Remoto](https://br.indeed.com/viewjob?jk=350f49b131a14724)**  
-  `BairesDev` · Brasília, DF, Brazil · remoto · nota 7  
-  _bate com o CV: sql, automacao, testes, dados, backend_
-- **[Desenvolvedor Backend Júnior Python / Pesquisa + Desenvolvimento - Trabalho Remoto](https://br.indeed.com/viewjob?jk=f8720ab957e200b8)**  
-  `BairesDev` · Maceió, AL, Brazil · remoto · nota 7  
-  _bate com o CV: python, sql, machine learning, dados, backend_
-- **[Junior QA Automation / Pesquisa + Desenvolvimento - Trabalho Remoto](https://br.indeed.com/viewjob?jk=6e3189f43f89e6b5)**  
-  `BairesDev` · São Bernardo do Campo, SP, Brazil · remoto · nota 7  
-  _bate com o CV: python, c++, aprendizado de maquina, api, dados_
-- **[Estágio de Performance e Processos](https://br.indeed.com/viewjob?jk=43494144f18cb400)**  
-  `Equanimus` · Remoto, Brazil · remoto · nota 7  
-  _bate com o CV: power bi, automacao, claude, dados, bi_
-- **[Vaga Afirmativa para Pessoas com Deficiência (PcD) - Trainee em Desenvolvimento de Software (Java, Python)](https://br.indeed.com/viewjob?jk=8a217625d384e3bd)**  
-  `Exadel` · São Paulo, SP, Brazil · remoto · nota 7  
-  _bate com o CV: python, sql, javascript, dados, inteligencia artificial_
-- **[Analista de TI Júnior | Foco em Segurança](https://br.indeed.com/viewjob?jk=3100b924d2caba45)**  
-  `Vertigo Tecnologia` · Remoto, Brazil · remoto · nota 7  
-  _bate com o CV: python, api, testes, claude, inteligencia artificial_
-- **[Engenheiro de Dados Azure Júnior - Remoto](https://br.indeed.com/viewjob?jk=df40c711504af87e)**  
-  `Dataside` · São Paulo, SP, Brazil · remoto · nota 6  
-  _bate com o CV: python, sql, dados, data_
-- **[Analista de Governança de Dados JR](https://br.indeed.com/viewjob?jk=299dc8834a04d15b)**  
-  `Grupo SysMap` · Remoto, Brazil · remoto · nota 6  
-  _bate com o CV: sql, power bi, dados, business intelligence_
-- **[Estagiário(a) de Inteligência de Supply Chain](https://br.indeed.com/viewjob?jk=e063ca35c1003ecc)**  
-  `Kaizen - A Casa da Autopeça` · Guará, DF, Brazil · nota 6  
-  _bate com o CV: sql, power bi, dados, bi_
-- **[Consultor GRC e Governança de Dados Jr](https://br.indeed.com/viewjob?jk=b099b6fcc550dec5)**  
-  `SOLOR TECNOLOGIA` · Rio de Janeiro, RJ, Brazil · remoto · nota 6  
-  _bate com o CV: sql, power bi, dados, data_
+- **[Backend Software Engineer Júnior (Sustentação)](https://br.indeed.com/viewjob?jk=136ec2401f3f46ec)**  
+  `Bemobi Wave` · Remoto, Brazil · remoto · nota 8  
+  _bate com o CV: sql, typescript, javascript, automacao, dados, backend_
+- **[Estágio de Dados (Comunicação)](https://br.indeed.com/viewjob?jk=2ac7028135e1bb0a)**  
+  `Radix Engenharia e Software` · Remoto, Brazil · remoto · nota 8  
+  _bate com o CV: python, sql, power bi, ciencia de dados, dados, bi_
+- **[Assistente de Administração Fiduciária](https://br.indeed.com/viewjob?jk=73e9d647a3f6ea20)**  
+  `CENTRO COOPERATIVO SICOOB` · Brasília, DF, Brazil · nota 7  
+  _bate com o CV: power bi, ciencia de dados, automacao, dados, bi_
+- **[Analista de Desenvolvimento de Software Júnior - Vaga Afirmativa para Mulheres](https://br.indeed.com/viewjob?jk=80c9c0200d18b9b4)**  
+  `Experian` · São Carlos, SP, Brazil · remoto · nota 6  
+  _bate com o CV: sql, testes, dados, ia_
+- **[Trainee de Teste](https://br.indeed.com/viewjob?jk=54aae1f06bf72709)**  
+  `PLACE TECNOLOGIA E INOVACAO S. A.` · Brasília, DF, Brazil · nota 6  
+  _bate com o CV: automacao, testes, qa, homologacao_
+- **[Analista Júnior de Logística de Transportes](https://br.indeed.com/viewjob?jk=d29c8218ac5c3a50)**  
+  `PepsiCo` · São Bernardo do Campo, SP, Brazil · remoto · nota 6  
+  _bate com o CV: power bi, automacao, dados, bi_
+- **[Analista de Qualidade Júnior](https://br.indeed.com/viewjob?jk=79d5a02b12024a68)**  
+  `STARTA` · Porto Alegre, RS, Brazil · remoto · nota 6  
+  _bate com o CV: automacao, testes, qa, dados_
 
-## 📋 Concursos (1)
+## 📋 Concursos (3)
 
-- **[Edital nº 20/2026](https://www.in.gov.br/web/dou/-/edital-n-20/2026-743661855)**  
+- **[EDITAL Nº 38/2026 - CGUAB/DED/PRE/REITORIA/IFPB, de 13 de novembro de 2026](https://www.in.gov.br/web/dou/-/edital-n-38/2026-cguab/ded/pre/reitoria/ifpb-de-13-de-novembro-de-2026-745505071)**  
+  `Instituto Federal de Educação, Ciência e Tecnologia da Paraí` · nota 6
+- **[AVISO DE LICITAÇÃO](https://www.in.gov.br/web/dou/-/aviso-de-licitacao-745442502)**  
+  `Tribunal Regional Eleitoral do Distrito Federal` · nota 6
+- **[EDITAL Nº 2/2025](https://www.in.gov.br/web/dou/-/edital-n-2/2025-745535823)**  
   `Universidade Federal do Estado do Rio de Janeiro` · nota 6
