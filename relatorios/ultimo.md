@@ -1,36 +1,31 @@
-# 📡 Radar — 30 de novembro de 2026
+# 📡 Radar — 8 de dezembro de 2026
 
-## 🎯 Estágios, trainee e júnior (10)
+## 🎯 Estágios, trainee e júnior (9)
 
-- **[Analista Junior - Operações e Negócios (Logística Restaurante)](https://br.indeed.com/viewjob?jk=c0f5e33067f8adb5)**  
-  `iFood` · Remoto, Brazil · remoto · nota 10  
-  ⚠️ empresa alvo  
-  _bate com o CV: python, sql, automacao, ia generativa, dados, data_
-- **[Analista de Negócios Jr | Planejamento & Operações](https://br.indeed.com/viewjob?jk=942d2ba5f1e761b7)**  
-  `iFood` · Remoto, Brazil · remoto · nota 10  
-  ⚠️ empresa alvo  
-  _bate com o CV: python, sql, automacao, claude, dados, inteligencia artificial_
-- **[Desenvolvedor Fullstack Junior](https://br.indeed.com/viewjob?jk=f9457c60659d623b)**  
-  `Addvisor` · São Paulo, SP, Brazil · remoto · nota 8  
-  _bate com o CV: sql, typescript, javascript, testes, dados, fullstack_
-- **[Analista de Atendimento (Inteligência Artificial) - Júnior](https://br.indeed.com/viewjob?jk=331bbdb207be9375)**  
-  `CENTRO COOPERATIVO SICOOB` · Brasília, DF, Brazil · nota 8  
-  _bate com o CV: power bi, ciencia de dados, automacao, testes, dados, bi_
-- **[Java Analista de Aplicação/Suporte | Junior (Remote)](https://br.indeed.com/viewjob?jk=3e7d6d2dae1cbc5e)**  
-  `Compass Uol` · Remoto, Brazil · remoto · nota 8  
-  _bate com o CV: sql, testes, homologacao, generative ai, dados, artificial intelligence_
-- **[Estágio em Tecnologia da Informação (TI)](https://br.indeed.com/viewjob?jk=1eb5a5b35dc61e29)**  
-  `DYNATEST ENGENHARIA` · Brasília, DF, Brazil · nota 7  
-  _bate com o CV: sql, automacao, testes, homologacao, dados_
-- **[Trainee de Qualidade (QA / Testes)](https://br.indeed.com/viewjob?jk=de56d39657a48523)**  
-  `MJV Innovation` · Remoto, Brazil · remoto · nota 7  
-  _bate com o CV: api, automacao, testes, qa, dados_
-- **[Desenvolvedor(a) Back-End Laravel - Júnior (Remoto)](https://br.indeed.com/viewjob?jk=4d2270f2f1422493)**  
-  `VExpenses` · Remoto, Brazil · remoto · nota 7  
-  _bate com o CV: python, testes, claude, dados, ia_
-- **[Analista de Dados Júnior - Vaga Afirmativa para Mulheres](https://br.indeed.com/viewjob?jk=990d6cb55b254f92)**  
-  `Experian` · São Carlos, SP, Brazil · remoto · nota 6  
-  _bate com o CV: python, sql, automacao, dados_
-- **[Mentor Tech](https://br.indeed.com/viewjob?jk=e60e1ff093969b18)**  
-  `MEMORA PROCESSOS INOVADORES` · Brasília, DF, Brazil · nota 6  
-  _bate com o CV: react, testes, dados, backend_
+- **[Engenheiro(a) Fullstack Java & Angular Júnior](https://br.indeed.com/viewjob?jk=c187882b1facf673)**  
+  `Experian` · São Paulo, SP, Brazil · remoto · nota 8  
+  _bate com o CV: sql, typescript, testes, ia generativa, dados, ia_
+- **[Analista de Processos e Automação Jr.](https://br.indeed.com/viewjob?jk=2bf20c7a975a8529)**  
+  `QUERO PASSAGEM` · Remoto, Brazil · remoto · nota 8  
+  _bate com o CV: python, javascript, automacao, ia generativa, dados, ia_
+- **[Analista de SOC N1 Jr](https://br.indeed.com/viewjob?jk=2aed4c015ad3d46a)**  
+  `EMPREGARE.com` · Brasília, DF, Brazil · nota 7  
+  _bate com o CV: machine learning, ciencia de dados, automacao, dados, inteligencia artificial_
+- **[Pessoa Analista de Dados Júnior](https://br.indeed.com/viewjob?jk=322c159a432cf726)**  
+  `AMcom` · Remoto, Brazil · remoto · nota 6  
+  _bate com o CV: python, sql, dados, data_
+- **[ANALISTA DE GESTÃO DE FROTAS JR - 022](https://br.indeed.com/viewjob?jk=1d92cfdcd2197fd4)**  
+  `Bosch` · Campinas, SP, Brazil · remoto · nota 6  
+  _bate com o CV: power bi, automacao, dados, bi_
+- **[Desenvolvedor(a) Júnior | PJ](https://br.indeed.com/viewjob?jk=0a51ca21a0c31cd3)**  
+  `IN.PACTO COMUNICACAO CORPORATIVA E DIGITAL SS` · Brasília, DF, Brazil · nota 6  
+  _bate com o CV: python, javascript, analytics, full stack_
+- **[Software Engineer (DevOps / Infra)](https://br.indeed.com/viewjob?jk=c999ab90ff5093fb)**  
+  `Looqbox` · Remoto, Brazil · remoto · nota 6  
+  _bate com o CV: python, testes, dados, inteligencia artificial_
+- **[Analista de Logística JR. - Jundiaí/SP](https://br.indeed.com/viewjob?jk=df3432ece2e3f0f7)**  
+  `MadeiraMadeira` · Jundiaí, SP, Brazil · remoto · nota 6  
+  _bate com o CV: ia generativa, claude, dados, ia_
+- **[C70 - Analista de Testes/Qualidade - Júnior](https://br.indeed.com/viewjob?jk=0ea1570d60e921aa)**  
+  `PLACE TECNOLOGIA E INOVACAO S. A.` · Brasília, DF, Brazil · nota 6  
+  _bate com o CV: python, javascript, automacao, testes_
