@@ -1,28 +1,30 @@
-# 📡 Radar — 21 de dezembro de 2026
+# 📡 Radar — 28 de dezembro de 2026
 
-## 🎯 Estágios, trainee e júnior (8)
+## 🎯 Estágios, trainee e júnior (5)
 
-- **[Full Stack Software Engineer | Remoto](https://br.indeed.com/viewjob?jk=e88d339a1f8f0dd7)**  
-  `Cargill` · São Paulo, SP, Brazil · remoto · nota 8  
-  _bate com o CV: python, javascript, react, automacao, inteligencia artificial, full stack_
-- **[Software Engineer | Remoto](https://br.indeed.com/viewjob?jk=d98e3c1941884b87)**  
-  `Cargill` · São Paulo, SP, Brazil · remoto · nota 8  
-  _bate com o CV: python, sql, typescript, react, dados, ia_
-- **[Assistente de Data Science](https://br.indeed.com/viewjob?jk=213a623ea915c3a3)**  
-  `Cortex Intelligence` · Remoto, Brazil · remoto · nota 8  
-  _bate com o CV: python, sql, machine learning, data science, dados, data_
-- **[Software Engineer](https://br.indeed.com/viewjob?jk=0c1c744e285a9786)**  
+- **[Software Engineer | Remoto](https://br.indeed.com/viewjob?jk=8a2bc8fc9c6cff46)**  
   `Cargill` · São Paulo, SP, Brazil · remoto · nota 7  
-  _bate com o CV: sql, javascript, automacao, testes, dados_
-- **[Desenvolvedor Científico](https://br.indeed.com/viewjob?jk=aa87ff764b786f2e)**  
-  `ESSS` · Florianópolis, SC, Brazil · remoto · nota 7  
-  _bate com o CV: python, c++, numpy, machine learning_
-- **[Estagio em relacionamento](https://br.indeed.com/viewjob?jk=b1aaefa9a5a61134)**  
-  `21 Saberes` · Brasília, DF, Brazil · nota 6  
-  _bate com o CV: ciencia de dados, automacao, dados, inteligencia artificial_
-- **[Analista DevOps JR](https://br.indeed.com/viewjob?jk=ee3a0263c43f3573)**  
-  `LIGHTHOUSE SOLUÇÕES EM INFORMÁTICA LTDA` · Remoto, Brazil · remoto · nota 6  
-  _bate com o CV: sql, automacao, testes, homologacao_
-- **[Estágio - Ciência de Dados](https://br.indeed.com/viewjob?jk=ef6ae4cab894abbf)**  
-  `Sistema Indústria - CNI SESI SENAI IEL - Departamento Nacion` · Brasília, DF, Brazil · nota 6  
-  _bate com o CV: power bi, ciencia de dados, dados, analytics_
+  _bate com o CV: python, sql, typescript, react, dados_
+- **[ESTAGIARIO NIVEL SUPERIOR | ECONOMIA DA SAUDE](https://br.indeed.com/viewjob?jk=423b9bec41068428)**  
+  `Hospital Mater Dei S/A` · Remoto, Brazil · remoto · nota 7  
+  _bate com o CV: sql, power bi, ciencia de dados, dados, bi_
+- **[Analista de Manutenção Jr. | Agendamento](https://br.indeed.com/viewjob?jk=af9bd73f90521c82)**  
+  `Infleet` · Remoto, Brazil · remoto · nota 7  
+  _bate com o CV: automacao, ia generativa, claude, dados, data_
+- **[CAS | Analista de Risco de Crédito JR - Foco em Modelagem de Dados](https://br.indeed.com/viewjob?jk=4030c898079bd660)**  
+  `Sicredi` · Porto Alegre, RS, Brazil · remoto · nota 7  
+  _bate com o CV: python, sql, ciencia de dados, dados, risco de credito_
+- **[Analista de CX Júnior com foco em CRM (CLT) | Remoto](https://br.indeed.com/viewjob?jk=a775fdef99af409e)**  
+  `Gran` · Remoto, Brazil · remoto · nota 6  
+  _bate com o CV: automacao, testes, dados, inteligencia artificial_
+
+## 📋 Concursos (4)
+
+- **[EDITAL Nº 8 - CÂMARA DOS DEPUTADOS - ANALISTA LEGISLATIVO, DE 21 DE DEZEMBRO DE 2026](https://www.in.gov.br/web/dou/-/edital-n-8-camara-dos-deputados-analista-legislativo-de-21-de-dezembro-de-2026-752424396)**  
+  `Câmara dos Deputados` · nota 6
+- **[Edital nº 2/2026](https://www.in.gov.br/web/dou/-/edital-n-2/2026-752006858)**  
+  `Universidade Federal do Estado do Rio de Janeiro` · nota 6
+- **[EDITAL Nº 2/2026, 24 de dezembro de 2026](https://www.in.gov.br/web/dou/-/edital-n-2/2026-24-de-dezembro-de-2026-752812729)**  
+  `Área de Administração` · nota 6
+- **[EDITAL Nº 1/2026, DE 24 de dezembro de 2026](https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951)**  
+  `Área de Administração` · nota 6
